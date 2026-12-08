@@ -4,8 +4,8 @@ Make things together in Blender, FreeCAD and Godot.
 
 **[Website, downloads and setup guide](https://threadline-desktop.ace70710.workers.dev)**
 
-This repository hosts release downloads and release information. The desktop application's source is not published here.
+Version 0.1.1 includes shared Google sign-in. Choose Continue with Google and use your own Google account; no developer keys or JSON imports are needed. The account service creates a stable Threadline identity and returns the browser to our branded confirmation page. Provider secrets stay on the server.
 
-This is a development preview. Provider configuration is needed before signing in and is supplied separately by the project owner. The Windows installer is unsigned. Install creative editors separately and use a reachable local network or trusted VPN for sessions. Teams and Friends are local directory previews; hosted accounts/presence and full geometry synchronization are not connected.
+This repository hosts release downloads and release information. The desktop source is not published here. Windows desktop/engine code is compiled natively; editor plugins remain scripts. Linux uses its separate PyInstaller packaging.
 
-Use the SHA-256 checksum files to verify downloads. See each release and the website setup guide for current capabilities and limitations.
+This is a development preview. The Windows installer is unsigned. Install creative editors separately and use a reachable LAN or trusted VPN for collaboration. Teams/Friends and workspace preferences remain local previews. Use the SHA-256 files to verify downloads, and read the website setup guide, account-privacy notice and release notes.
