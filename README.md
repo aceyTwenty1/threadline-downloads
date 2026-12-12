@@ -4,12 +4,14 @@ Make things together in Blender, FreeCAD and Godot.
 
 **[Website and downloads](https://threadline-desktop.ace70710.workers.dev)**
 
-The app is now named **ThreadLine**. Version 0.1.7 updates the desktop app, editor panels, website and download names while keeping existing sign-ins and projects compatible.
+Version **0.2.0** adds a Blender native data sync preview: meshes, new/deleted objects, materials, modifiers, lights, cameras, animation and scene settings. Independent datablocks can be edited together; competing changes preserve a full local project backup. Late joiners catch up with accepted updates.
+
+Use the same Blender major/minor version on both computers. Return to **Object Mode** to exchange edits. Verified with Blender 5.3 on Windows. External caches, running scripts, preferences and unvalidated workflows remain outside the verified scope. FreeCAD and Godot retain their placement/transform limits.
 
 Use your own Google account or an email/password account. Provider secrets stay on the account server; no OAuth keys or client JSON imports are needed.
 
 Find the [setup guide](https://threadline-desktop.ace70710.workers.dev/guide), [changelog](https://threadline-desktop.ace70710.workers.dev/changelog), [support](https://threadline-desktop.ace70710.workers.dev/support), [terms](https://threadline-desktop.ace70710.workers.dev/terms) and [privacy notice](https://threadline-desktop.ace70710.workers.dev/privacy) on the website.
 
-This repository hosts release downloads and release information. Desktop source is not published here. Windows desktop/engine code is compiled natively; editor plugins remain scripts. Linux uses its separate PyInstaller packaging.
+This repository hosts release downloads and release information. Desktop source is not published here. Windows desktop/engine code is compiled natively; editor plugins remain scripts. Linux uses PyInstaller packaging.
 
 This is a development preview. The Windows installer is unsigned. Install creative editors separately and use a reachable LAN or trusted VPN for collaboration. Friends/Teams directories and workspace preferences remain local. Compare downloads with their SHA-256 files.
