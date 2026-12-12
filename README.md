@@ -4,9 +4,9 @@ Make things together in Blender, FreeCAD and Godot.
 
 **[Website and downloads](https://threadline-desktop.ace70710.workers.dev)**
 
-Version **0.2.0** adds a Blender native data sync preview: meshes, new/deleted objects, materials, modifiers, lights, cameras, animation and scene settings. Independent datablocks can be edited together; competing changes preserve a full local project backup. Late joiners catch up with accepted updates.
+Version **0.2.1** adds a Blender native data sync preview: meshes, new/deleted objects, materials, modifiers, lights, cameras, animation and scene settings. Independent datablocks can be edited together; competing changes preserve a full local project backup. Late joiners catch up with accepted updates.
 
-Use the same Blender major/minor version on both computers. Return to **Object Mode** to exchange edits. Verified with Blender 5.3 on Windows. External caches, running scripts, preferences and unvalidated workflows remain outside the verified scope. FreeCAD and Godot retain their placement/transform limits.
+Use the same Blender major/minor version on both computers. Exchange mesh modeling in Edit Mode, standard Sculpt mesh changes and image-pixel updates while remaining in your working mode. Updates wait for active gestures. Multires, Dyntopo, UDIM, caches and collaborative undo still need dedicated validation. Verified with Blender 5.3 on Windows. External caches, running scripts, preferences and unvalidated workflows remain outside the verified scope. FreeCAD and Godot retain their placement/transform limits.
 
 Use your own Google account or an email/password account. Provider secrets stay on the account server; no OAuth keys or client JSON imports are needed.
 
